@@ -1,1 +1,8 @@
-TODO: 提交前填入真实 GitHub 公开链接（页面未提供，初版不代填）
+https://github.com/myanb7001-dot/zzu-p2-skills
+
+赛题：Graphical Abstract（图形摘要）
+Challenge ID：graphical-abstract-7030fff2
+本 Skill 目录：https://github.com/myanb7001-dot/zzu-p2-skills/tree/main/q05_graphical_abstract
+
+仓库为公开仓库，无需登录即可访问。
+仓库根目录 README.md 列出九道赛题的完整对照表。

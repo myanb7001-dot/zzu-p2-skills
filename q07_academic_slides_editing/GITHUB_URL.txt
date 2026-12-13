@@ -1,1 +1,8 @@
-TODO: 提交前填入真实 GitHub 公开链接（页面未提供，初版不代填）
+https://github.com/myanb7001-dot/zzu-p2-skills
+
+赛题：学术 PPT 生成与编辑
+Challenge ID：ppt-6ad93034
+本 Skill 目录：https://github.com/myanb7001-dot/zzu-p2-skills/tree/main/q07_academic_slides_editing
+
+仓库为公开仓库，无需登录即可访问。
+仓库根目录 README.md 列出九道赛题的完整对照表。

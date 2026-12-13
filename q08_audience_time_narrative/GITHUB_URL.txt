@@ -1,1 +1,8 @@
-TODO: 提交前填入真实 GitHub 公开链接（页面未提供，初版不代填）
+https://github.com/myanb7001-dot/zzu-p2-skills
+
+赛题：学术汇报内容组织
+Challenge ID：challenge-20870c35
+本 Skill 目录：https://github.com/myanb7001-dot/zzu-p2-skills/tree/main/q08_audience_time_narrative
+
+仓库为公开仓库，无需登录即可访问。
+仓库根目录 README.md 列出九道赛题的完整对照表。
